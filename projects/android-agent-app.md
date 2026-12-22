@@ -39,3 +39,11 @@ The approved chat layout with the agent as a character above its steps, a pictur
 
 ## App icon
 The agent's face on a sunrise glow with a small amber cut-out, plus a themed (monochrome) version for Android 13+.
+
+## One more round before building (22 Dec)
+Feedback: sign-up and log-in shared one idea (the door), and the night was too blue. So each now gets its own story:
+- **Night, fireflies:** a warm room lit by a jar on the bedside table. Each finished job flies in through the window as a firefly with its name, and the jar glows brighter. The agent falls asleep beside it, and dawn comes in through the window.
+- **Sign up, "Bring your agent to life":** paper pieces fly together into your agent as you type your name. Its eyes open at your email. During your password it squeezes its eyes shut ("I'm not looking!"). On Create account it jumps and says hi.
+- **Log in, "It waited for you":** the agent sleeps on a cushion under a hanging lamp. One eye opens at your email, both at your password. On Log in it jumps ("You're back!") and its notes fan out.
+
+Lesson: every screen in a flow needs its own story. Two screens with the same idea feel like one.
