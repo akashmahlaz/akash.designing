@@ -18,7 +18,7 @@ The feeling: **relief, your time is given back.** Each screen plays a short loop
 
 1. **Morning, "Say it once."** You type "Book my Goa trip for Friday". The agent pops out of the bar, and a train ticket, the beach and Friday on the calendar fly out around it, then fold back in: "Booked for Friday". Chai steams in the corner under a sunrise glow.
 2. **Afternoon, "Live your day. I'll do the rest."** A kite sways over a rooftop with the black water tank. The agent types on a tiny laptop and three jobs tick off.
-3. **Night** - first version felt normal. Being redesigned with more creativity.
+3. **Night, "Wake up to it done."** The first version (phone on a pillow) felt normal. Take 2: the same rooftop at night. Each finished job floats up as a sky lantern with its name, then the sky turns to dawn while the agent sleeps.
 
 ### Type
 - Instrument Serif: headlines.
@@ -29,5 +29,13 @@ The feeling: **relief, your time is given back.** Each screen plays a short loop
 - The character: Rive, with states like waving, working and sleeping, switched by the app.
 - Reduce motion: show the still scene.
 
-## Next
-Sign-up and log-in as stories, the app icon, then the main window in the same style.
+## Sign-up and log-in: the agent's front door
+A blue door with a marigold toran, a brass nameplate, a red letterbox and a diya on the step.
+- **Sign up, "Make yourself at home":** your name appears on the nameplate as you type, your email drops into the letterbox as a letter, your password is a key turning in the lock, and on Create account the door opens and your agent waves.
+- **Log in, "Welcome home":** your name is already on the nameplate, the bell rings as you type your email, the key turns, the door opens, the agent jumps, and notes from while you were away fan out.
+
+## Main window
+The approved chat layout with the agent as a character above its steps, a picture card that asks before booking, and a sky that follows the time of day (morning, afternoon, night).
+
+## App icon
+The agent's face on a sunrise glow with a small amber cut-out, plus a themed (monochrome) version for Android 13+.
